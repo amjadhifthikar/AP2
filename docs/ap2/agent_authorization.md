@@ -26,7 +26,7 @@ The authorization process is broken into two steps:
     <figcaption align="center">Mandate Delegation</figcaption>
   </figure>
   <figure>
-    <img src="/../assets/action_authorization_overview.svg" style="width:100%" alt="Diagram illustrating the Action Authorization process">
+    <img src="../assets/action_authorization_overview.svg" style="width:100%" alt="Diagram illustrating the Action Authorization process">
     <figcaption align="center">Action Authorization</figcaption>
   </figure>
 </div>
